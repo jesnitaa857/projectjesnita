@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portofolio saya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bungee&family=Gravitas+One&family=League+Gothic&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Hi! Its me Jesnita Kayla Putri</h1>
+         <p>pelajar dari SMKN 1 NGANJUK</p>
+        
+    <nav>
+        <a href="#home">home</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#proyek">proyek</a>
+        <a href="#kontak">kontak</a>
+    </nav>
+    </header>
+    <main>
+         <section id="home">
+             <h2>Hello everyone, nama saya jesnita</h2>
+             <p>saya adalah seorang pelajar dari jurusan pengembangan gim SMKN 1 Nganjuk.saya sedang belajar untuk mengembangkan web.saya akan terus berusaha untuk mencapai hasil yang saya inginkan</p>          
+            <img src="foto1.jpeg" alt="foto saya" width="200px">
+            </section>
+          <section id="tentang">
+             <h2>tentang saya</h2> 
+             <p> saya adalah pelaja SMKN 1 Nganjuk jurusan pengembangan gim yang mempunyai semangat tinggi dalam belajar web development saya tertarik sebagai pelajar, saya berkomitmen terus untuk meningkatkan pengetahuan dan keterampila agar dapat meeraih prestasi</p>
+             
+             <h3>skills</h3>
+             <ul>
+                 <li>html</li>
+                 <li>css</li>
+                 <li>javascript</li>
+                 <li>desain grafis dasar</li>
+             </ul>
+             
+          </section>
+
+           <section id="proyek">
+             <header class="proyek-header">
+                 <h2>proyek saya</h2>
+                 <p>berikut adalah beberapa proyek yang telah saya kerjakan:</p>
+             </header>
+             <article class="proyek-card">
+                <figure>
+                    <img src="karya2.jpeg" alt="proyek 1" width="200px">
+                </figure>
+                <div class="card-content">
+                    <h3>proyek 1: web portofoolio diri sederhana</h3>
+                    <p>website portofolio sederhana menggunakan html dan css.</p>
+                </div>
+             </article>
+               
+             <article class="proyek-card">
+                <figure>
+                    <img src="karya1.jpeg" alt="proyek 2" width="200px">
+                </figure>
+                <div class="card-content">
+                    <h3>proyek 2: membuat poster</h3>
+                    <p>saya membuat poster desain menggunakan software desain grafis canva.</p>
+                </div>
+                </article>
+            </section>
+           <section id="kontak">
+               <h2>kontak saya</h2>
+               <form action="proses-form.php" method="POST">
+                     <label for="nama">Nama lengkap:</label>
+                     <input type="text" id="nama" name="nama" required>
+    
+                     <label for="email">Email:</label>
+                     <input type="email" id="email" name="email" required>
+    
+                     <label for="pesan">Pesan:</label><br>
+                     <textarea id="pesan" name="pesan" rows="7" cols="50" required></textarea>
+                     <label for="subjek">subjek</label>
+                     <select id="subjek" name="subjek">
+                         <option value="pertanyaan">umum</option>
+                         <option value="masukan">masukan</option>
+                         <option value="lainnya">kerjasama</option>
+                     </select>
+
+                     <input type="checkbox" id="newletter" name="newsletter">
+                     <label for="newsletter">berlangganan newletter</label>
+                     <button type="submit">kirim</button>
+               </form>
+               <p>Email: <a href="mailto:jesnita.kayla.putri@gmail.com">jesnita.kayla.putri@gmail.com</a></p>
+               <P>Github: <a href="https://github.com/jesnita">jesnita</a></P>
+        
+           </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 jesnita kayla putri.All right reserved</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
