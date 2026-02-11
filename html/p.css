@@ -1,0 +1,229 @@
+/* Import Font dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap');
+
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Palet Warna Pastel & Lucu */
+    --bg-color: #fff9f2;       /* Krem sangat muda */
+    --primary-color: #ffb7b2;  /* Pink pastel */
+    --secondary-color: #b5ead7; /* Mint pastel */
+    --text-color: #6d6875;     /* Abu-abu keunguan */
+    --white: #ffffff;
+    --card-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* --- Header & Navigasi --- */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: var(--white);
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: var(--card-shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-family: 'Pacifico', cursive;
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    background: var(--bg-color);
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+nav a:hover {
+    background: var(--primary-color);
+    color: var(--white);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 183, 178, 0.4);
+}
+
+/* --- Layout Umum --- */
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 40px;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    font-family: 'Pacifico', cursive;
+    color: var(--text-color);
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    border-bottom: 2px dashed var(--secondary-color);
+    display: inline-block;
+    width: 100%;
+}
+
+/* --- Home Section --- */
+#home {
+    text-align: center;
+}
+
+#home img {
+    width: 200px; /* Sesuai HTML */
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--primary-color);
+    padding: 5px;
+    margin-top: 20px;
+    background-color: var(--white);
+}
+
+/* --- Proyek Section --- */
+.proyek {
+    background: var(--bg-color);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    border: 2px solid #fff0f0;
+}
+
+.proyek img {
+    width: 200px; 
+    border-radius: 10px;
+    margin-top: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.proyek img:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+/* --- Kontak Section --- */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+input, textarea, select {
+    padding: 12px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    font-family: 'Quicksand', sans-serif;
+    width: 100%;
+    background: #fafafa;
+    transition: border 0.3s;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    background: var(--white);
+}
+
+/* Checkbox styling */
+input[type="checkbox"] {
+    width: auto;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+button {
+    background: var(--primary-color);
+    color: var(--white);
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #ff9e99;
+    transform: scale(1.02);
+}
+
+.link-kontak {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.link-kontak a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8rem;
+    color: #aaa;
+    background: var(--white);
+    margin-top: 20px;
+}
+
+/* --- Responsif (HP) --- */
+@media (max-width: 600px) {
+    header h1 { font-size: 1.8rem; }
+    section { padding: 25px; }
+    nav a { font-size: 0.9rem; padding: 8px 15px; }
+}
